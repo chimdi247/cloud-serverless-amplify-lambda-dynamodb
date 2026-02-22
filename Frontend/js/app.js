@@ -2,7 +2,7 @@
  * FETCH STUDENT DATA (unchanged API logic)
  ********************************************/
 var fetchStudentData = () => {
-    var endpoint = 'https://u2cgvubqp6.execute-api.eu-west-2.amazonaws.com/student-api/getStudent';
+    var endpoint = 'https://u2cgvubqp6.execute-api.eu-west-2.amazonaws.com/student-api/getSudent';
 
     return fetch(endpoint)
         .then(response => {
